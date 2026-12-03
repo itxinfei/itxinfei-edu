@@ -36,3 +36,6 @@ xc-ui-pc-static-portal/plugins/jquery/src/traversing/.DS_Store
 # 大文件仅保留本地，不纳入版本控制
 /Doc/门户/xc-ui-pc-static-portal.rar
 /Doc/界面原型.rar
+
+# 课程资料目录仅保留本地，不纳入版本控制
+/Doc/
