@@ -27,3 +27,8 @@ xc-ui-pc-static-portal/plugins/jquery/src/css/.DS_Store
 xc-ui-pc-static-portal/plugins/jquery/src/data/.DS_Store
 xc-ui-pc-static-portal/plugins/jquery/src/manipulation/.DS_Store
 xc-ui-pc-static-portal/plugins/jquery/src/traversing/.DS_Store
+
+# 讲义与图片仅保留本地，不纳入版本控制
+/docs/*
+!/docs/index.html
+!/docs/.nojekyll
