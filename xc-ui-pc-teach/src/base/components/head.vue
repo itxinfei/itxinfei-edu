@@ -33,7 +33,7 @@
       </el-col>
     </el-col>
     <!-- 1.0 利用mint-ui中的header组件实现整个系统的头部 -->
-    <!-- <mt-header fixed title="传智播客.黑马程序员Vue商城系统">
+    <!-- <mt-header fixed title="传智播客.心飞程序员Vue商城系统">
        <router-link to="/" slot="left">
          <mt-button icon="back">首页</mt-button>
        </router-link>

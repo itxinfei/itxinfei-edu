@@ -171,10 +171,10 @@
   export default {
     head() {
       return {
-        title: '传智播客-一样的教育,不一样的品质',
+        title: '心飞-一样的教育,不一样的品质',
         meta: [
           {charset: 'utf-8'},
-          {name: 'description', content: '传智播客专注IT培训,Java培训,Android培训,安卓培训,PHP培训,C++培训,网页设计培训,平面设计培训,UI设计培训,移动开发培训,网络营销培训,web前端培训,云计算大数据培训,全栈工程师培训,产品经理培训。'},
+          {name: 'description', content: '心飞专注IT培训,Java培训,Android培训,安卓培训,PHP培训,C++培训,网页设计培训,平面设计培训,UI设计培训,移动开发培训,网络营销培训,web前端培训,云计算大数据培训,全栈工程师培训,产品经理培训。'},
           {name: 'keywords', content: this.keywords}
         ],
         link: [
