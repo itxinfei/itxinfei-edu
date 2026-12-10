@@ -4,7 +4,7 @@
 ![Logo](docs/logo.png)
 
 
-<h1>🎯 学成在线（Online Education Platform）</h1>
+<h1>🎯 心飞学堂（Online Education Platform）</h1>
 
 
  一个基于互联网+的 IT 职业教育平台，提供课程学习、练习、考试等完整教学服务。
@@ -68,7 +68,7 @@
 
 根据Analysys易观发布的数据显示，预计2019年中国互联网教育市场交易规模将达到3718亿元人民币，未来三年互联网教育市场规模保持高速增长。
 
-学成在线借鉴了 MOOC（大型开放式网络课程）的设计思想，是一个提供 IT 职业课程在线学习的平台，为即将和已经加入 IT 领域的技术人才提供在线学习服务，用户通过在线学习、在线练习、在线考试等完成知识掌握，并能在工作中熟练应用。
+心飞学堂借鉴了 MOOC（大型开放式网络课程）的设计思想，是一个提供 IT 职业课程在线学习的平台，为即将和已经加入 IT 领域的技术人才提供在线学习服务，用户通过在线学习、在线练习、在线考试等完成知识掌握，并能在工作中熟练应用。
 
 ![项目架构图](https://broadscope-dialogue-new.oss-cn-beijing.aliyuncs.com/output/20250518/14751ad9302816e9bcab3f869d019672.png?Expires=1779079743&OSSAccessKeyId=LTAI5tL97mBYzVcjkG1cUyin&Signature=ZDMfGTvBOP9jsumoQ1KBDhyiD0Q%3D)
 
@@ -76,9 +76,9 @@
 
 ### 二、功能模块
 
-当前市场的在线教育模式多种多样，包括：B2C、C2C、B2B2C 等业务模式。学成在线采用 **B2B2C 模式**，即向企业或个人提供平台进行教学服务，老师和学生通过平台完成整个教学过程。
+当前市场的在线教育模式多种多样，包括：B2C、C2C、B2B2C 等业务模式。心飞学堂采用 **B2B2C 模式**，即向企业或个人提供平台进行教学服务，老师和学生通过平台完成整个教学过程。
 
-类似平台有网易云课堂、腾讯课堂等，而学成在线专注于 **IT 职业课程在线教学**。
+类似平台有网易云课堂、腾讯课堂等，而心飞学堂专注于 **IT 职业课程在线教学**。
 
 主要功能模块如下：
 
@@ -95,7 +95,7 @@
 
 ### 三、技术架构
 
-学成在线采用当前流行的 **前后端分离架构** 开发，由用户层、UI 层、微服务层、数据层等组成，支持 PC、App、H5 等多终端访问。
+心飞学堂采用当前流行的 **前后端分离架构** 开发，由用户层、UI 层、微服务层、数据层等组成，支持 PC、App、H5 等多终端访问。
 
 ![技术架构图](https://broadscope-dialogue-new.oss-cn-beijing.aliyuncs.com/output/20250518/d4a533458276d4beb9d03a4d1af83be3.png?Expires=1779079743&OSSAccessKeyId=LTAI5tL97mBYzVcjkG1cUyin&Signature=VvqEO%2FT%2BqpEt4R9fFMbW9q7suqQ%3D)
 
@@ -120,7 +120,7 @@
 
 ### 六、核心微服务技术栈
 
-学成在线后端基于 **Spring Boot + Spring Cloud** 构建，采用微服务架构设计，具备良好的扩展性与维护性。
+心飞学堂后端基于 **Spring Boot + Spring Cloud** 构建，采用微服务架构设计，具备良好的扩展性与维护性。
 
 #### ✅ 持久层
 - MySQL

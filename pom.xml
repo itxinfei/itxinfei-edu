@@ -32,7 +32,7 @@
         <module>xc-govern-gateway</module>
     </modules>
 
-    <!--学成在线-->
+    <!--心飞学堂-->
     <groupId>com.xuecheng</groupId>
     <artifactId>xc-framework-parent</artifactId>
     <packaging>pom</packaging>

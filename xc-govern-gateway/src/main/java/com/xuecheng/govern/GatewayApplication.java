@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.cloud.netflix.zuul.EnableZuulProxy;
 
 /**
- * 学成在线网关
+ * 心飞学堂网关
  */
 @EnableZuulProxy
 @SpringBootApplication
