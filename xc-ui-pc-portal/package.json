@@ -1,7 +1,7 @@
 {
-  "name": "xc-portal",
+  "name": "itxinfei-edu-portal",
   "version": "1.0.0",
-  "description": "xc-portal",
+  "description": "itxinfei-edu-portal",
   "author": "mrt_0607@126.com",
   "private": true,
   "dependencies": {
