@@ -1,5 +1,5 @@
-# xc-ui-portal
-# xc-portal
+# itxinfei-edu-portal
+# itxinfei-edu-portal
 
 
 ## Build Setup

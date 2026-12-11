@@ -1,7 +1,7 @@
 importScripts('/_nuxt/workbox.476439e0.js')
 
 const workboxSW = new self.WorkboxSW({
-  "cacheId": "xc-portal",
+  "cacheId": "itxinfei-edu-portal",
   "clientsClaim": true,
   "directoryIndex": "/"
 })
