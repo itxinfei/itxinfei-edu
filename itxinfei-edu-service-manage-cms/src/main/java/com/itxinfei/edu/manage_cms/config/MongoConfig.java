@@ -10,7 +10,7 @@ import org.springframework.context.annotation.Configuration;
 
 /**
  * 配置mongo
- * @author pangzhao
+ * @author itxinfei
  */
 @Configuration
 public class MongoConfig {
