@@ -47,7 +47,7 @@ public class TestJwt {
         RSAPrivateKey aPrivate = (RSAPrivateKey) keyPair.getPrivate();
         //jwt令牌的内容
         Map<String,String> body = new HashMap<>();
-        body.put("name","itcast");
+        body.put("name","itxinfei");
         String bodyString = JSON.toJSONString(body);
         //生成jwt令牌
         Jwt jwt = JwtHelper.encode(bodyString, new RsaSigner(aPrivate));

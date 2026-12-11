@@ -55,7 +55,7 @@ public class TestClient {
         //定义body
         LinkedMultiValueMap<String, String> body = new LinkedMultiValueMap<>();
         body.add("grant_type","password");
-        body.add("username","itcast");
+        body.add("username","itxinfei");
         body.add("password","12322");
 
         HttpEntity<MultiValueMap<String, String>> httpEntity = new HttpEntity<>(body, header);
