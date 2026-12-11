@@ -13,28 +13,28 @@
 
     <!--子模块-->
     <modules>
-        <module>xc-framework-common</module>
-        <module>xc-framework-model</module>
-        <module>xc-framework-utils</module>
-        <module>xc-service-manage-cms</module>
-        <module>xc-service-manage-cms-client</module>
-        <module>xc-service-manage-course</module>
-        <module>xc-service-manage-media</module>
-        <module>xc-service-manage-media-processor</module>
-        <module>xc-service-manage-order</module>
-        <module>xc-service-api</module>
-        <module>xc-service-base-filesystem</module>
-        <module>xc-service-learning</module>
-        <module>xc-service-search</module>
-        <module>xc-service-ucenter</module>
-        <module>xc-service-ucenter-auth</module>
-        <module>xc-govern-center</module>
-        <module>xc-govern-gateway</module>
+        <module>itxinfei-edu-framework-common</module>
+        <module>itxinfei-edu-framework-model</module>
+        <module>itxinfei-edu-framework-utils</module>
+        <module>itxinfei-edu-service-manage-cms</module>
+        <module>itxinfei-edu-service-manage-cms-client</module>
+        <module>itxinfei-edu-service-manage-course</module>
+        <module>itxinfei-edu-service-manage-media</module>
+        <module>itxinfei-edu-service-manage-media-processor</module>
+        <module>itxinfei-edu-service-manage-order</module>
+        <module>itxinfei-edu-service-api</module>
+        <module>itxinfei-edu-service-base-filesystem</module>
+        <module>itxinfei-edu-service-learning</module>
+        <module>itxinfei-edu-service-search</module>
+        <module>itxinfei-edu-service-ucenter</module>
+        <module>itxinfei-edu-service-ucenter-auth</module>
+        <module>itxinfei-edu-govern-center</module>
+        <module>itxinfei-edu-govern-gateway</module>
     </modules>
 
     <!--心飞学堂-->
-    <groupId>com.xuecheng</groupId>
-    <artifactId>xc-framework-parent</artifactId>
+    <groupId>com.itxinfei.edu</groupId>
+    <artifactId>itxinfei-edu-framework-parent</artifactId>
     <packaging>pom</packaging>
     <version>1.0-SNAPSHOT</version>
 

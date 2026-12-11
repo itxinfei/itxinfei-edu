@@ -1,4 +1,4 @@
-# Xuecheng Online (xuecheng-parent)
+# Itxinfei Edu (itxinfei-edu)
 
 [中文](README.md) · English
 
